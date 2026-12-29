@@ -127,7 +127,9 @@ public class AssemblerService {
 
                 // Capture stats output
                 if (line.contains("Assembly Result:") || line.contains("Genome length:") ||
-                        line.contains("Input reads:") || line.contains("Graph vertices:")) {
+                        line.contains("Input reads:") || line.contains("Graph vertices:") ||
+                        line.contains("Graph edges:") || line.contains("Tips removed:") ||
+                        line.contains("Bubbles resolved:")) {
                     statsOutput.append(line).append("\n");
                 }
             }
